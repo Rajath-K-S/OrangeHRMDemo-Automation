@@ -22,7 +22,6 @@ Login, Employee Management (PIM), Leave, and Admin.
 - **Reporting:** Extent Reports / Allure Reports
 - **Dependency Management & Build:** Maven
 - **Browser Management:** WebDriverManager
-- **CI/CD:** Jenkins
 - **Version Control:** Git & GitHub
 
 ---
@@ -84,19 +83,6 @@ browser=chrome
 - **Thread-safe TestContext:** For sharing data across tests
 
 ---
-
-## Installation & Setup
-
-```
-# Clone repository
-git clone: https://github.com/siddhugurubhetti8483/SDET-OrangeHRM-Selenium-Automation.git
-
-# Go to project folder
-cd OrangeHRM-Selenium
-
-# Install dependencies
-mvn clean install
-```
 
 ## How to Run Tests
 
