@@ -22,7 +22,6 @@ Login, Employee Management (PIM), Leave, and Admin.
 - **Reporting:** Extent Reports / Allure Reports
 - **Dependency Management & Build:** Maven
 - **Browser Management:** WebDriverManager
-- **CI/CD:** Jenkins (optional)
 - **Version Control:** Git & GitHub
 
 ---
@@ -85,19 +84,6 @@ browser=chrome
 
 ---
 
-## Installation & Setup
-
-```
-# Clone repository
-git clone: https://github.com/siddhugurubhetti8483/SDET-OrangeHRM-Selenium-Automation.git
-
-# Go to project folder
-cd OrangeHRM-Selenium
-
-# Install dependencies
-mvn clean install
-```
-
 ## How to Run Tests
 
 ### Run all tests using Maven:
@@ -122,12 +108,5 @@ mvn clean test -DsuiteXmlFile=testng.xml
 
 - **ExtentReports (HTML):** `target/extent-report.html`
 - **Cucumber (Console & Summary):** printed in console
-
-- Screenshots of test failures are stored in: `target/screenshots/<testMethodName>.png`
-
----
-
-- CI/CD pipeline integration with Jenkins
-- Docker & Selenium Grid for distributed testing
 - Integration with Allure Reports
 - API testing integration (RestAssured)
